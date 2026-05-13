@@ -1,0 +1,15 @@
+[user]
+	name = aj_harp
+	email = aj_harp@yahoo.com
+[init]
+	defaultBranch = main
+[safe]
+	directory = /mnt/c/repositories/webflyx
+	directory = /mnt/c/repositories/webflyx-local
+	directory = *
+[credential "https://github.com"]
+	helper = 
+	helper = !/home/aj_harp/.local/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/home/aj_harp/.local/bin/gh auth git-credential
